@@ -3,4 +3,4 @@ pimcore:
         class_definitions:
             layout:
                 map:
-                    grid: \TorqIT\ObjectLayoutGridBundle\DataType\Layout\Grid
+                    grid: \TorqNorth\ObjectLayoutGridBundle\DataType\Layout\Grid

@@ -1,20 +1,20 @@
 {
-    "license": "proprietary",
-    "name": "torqit/pimcore-object-layout-grid-bundle",
-    "type": "pimcore-bundle",
-    "require": {
-        "pimcore/pimcore": "^12.0"
-    },
-    "autoload": {
-        "psr-4": {
-            "TorqIT\\ObjectLayoutGridBundle\\": "src"
-        }
-    },
-    "extra": {
-        "pimcore": {
-            "bundles": [
-                "TorqIT\\ObjectLayoutGridBundle\\ObjectLayoutGridBundle"
-            ]
-        }
+  "license": "proprietary",
+  "name": "torqnorth/pimcore-object-layout-grid-bundle",
+  "type": "pimcore-bundle",
+  "require": {
+    "pimcore/pimcore": "^12.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "TorqNorth\\ObjectLayoutGridBundle\\": "src"
     }
+  },
+  "extra": {
+    "pimcore": {
+      "bundles": [
+        "TorqNorth\\ObjectLayoutGridBundle\\ObjectLayoutGridBundle"
+      ]
+    }
+  }
 }

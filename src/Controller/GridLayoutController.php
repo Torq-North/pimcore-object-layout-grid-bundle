@@ -1,6 +1,6 @@
 <?php
 
-namespace TorqIT\ObjectLayoutGridBundle\Controller;
+namespace TorqNorth\ObjectLayoutGridBundle\Controller;
 
 use Pimcore\Bundle\AdminBundle\Controller\AdminAbstractController;
 use Pimcore\Bundle\CustomReportsBundle\Tool\Adapter\Sql;
@@ -10,7 +10,7 @@ use Symfony\Component\HttpFoundation\Response;
 use Symfony\Component\Routing\Attribute\Route;
 use Pimcore\Bundle\CustomReportsBundle\Tool\Config;
 use Pimcore\Model\DataObject\ClassDefinition;
-use TorqIT\ObjectLayoutGridBundle\DataType\Layout\Grid;
+use TorqNorth\ObjectLayoutGridBundle\DataType\Layout\Grid;
 
 class GridLayoutController extends AdminAbstractController
 {

@@ -1,6 +1,6 @@
 <?php
 
-namespace TorqIT\ObjectLayoutGridBundle\DependencyInjection;
+namespace TorqNorth\ObjectLayoutGridBundle\DependencyInjection;
 
 use Symfony\Component\Config\Definition\Builder\TreeBuilder;
 use Symfony\Component\Config\Definition\ConfigurationInterface;

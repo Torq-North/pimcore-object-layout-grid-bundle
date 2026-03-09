@@ -1,6 +1,6 @@
 <?php
 
-namespace TorqIT\ObjectLayoutGridBundle\DependencyInjection;
+namespace TorqNorth\ObjectLayoutGridBundle\DependencyInjection;
 
 use Symfony\Component\DependencyInjection\ContainerBuilder;
 use Symfony\Component\Config\FileLocator;
