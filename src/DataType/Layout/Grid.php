@@ -1,6 +1,6 @@
 <?php
 
-namespace TorqIT\ObjectLayoutGridBundle\DataType\Layout;
+namespace TorqNorth\ObjectLayoutGridBundle\DataType\Layout;
 
 use Pimcore\Model\DataObject\ClassDefinition\Data\LayoutDefinitionEnrichmentInterface;
 use Pimcore\Model\DataObject\ClassDefinition\Layout;

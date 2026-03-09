@@ -1,9 +1,10 @@
 # pimcore-object-layout-grid-bundle
+
 This bundle will enable defining custom grid layout fields on a Pimcore DataObject.
 
 # Installing the package via composer
 
-This bundle is easily installed via composer: `composer require torqit/pimcore-object-layout-grid-bundle`
+This bundle is easily installed via composer: `composer require torqnorth/pimcore-object-layout-grid-bundle`
 
 # Steps to create a grid layout on a DataObject:
 

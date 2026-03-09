@@ -1,6 +1,6 @@
 <?php
 
-namespace TorqIT\ObjectLayoutGridBundle;
+namespace TorqNorth\ObjectLayoutGridBundle;
 
 use Pimcore\Extension\Bundle\AbstractPimcoreBundle;
 use Pimcore\Extension\Bundle\Traits\BundleAdminClassicTrait;
